@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A clean, accessible simple calculator for basic addition, subtraction, multiplication, and division.">
+    <link rel="stylesheet" href="style.css">
+    <title>Simple Calculator</title>
+</head>
+
+<body>
+    <main class="card">
+
+        <header class="header">
+            <h1>Simple Calculator</h1>
+        </header>
+
+        <div class="input">
+            <div class="field">
+                <input type="number" id="input1" class="input1" placeholder="First Number">
+            </div>
+
+            <div class="field operator-field">
+                <div class="operator">?</div>
+            </div>
+
+            <div class="field">
+                <input type="number" id="input2" class="input2" placeholder="Second Number">
+            </div>
+
+            <div class="equals">=</div>
+
+            <div class="field">
+                <div class="output" aria-live="polite">Result</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn" id="add" aria-label="Add">+</button>
+            <button class="btn" id="subtract" aria-label="Subtract">-</button>
+            <button class="btn" id="multiply" aria-label="Multiply">×</button>
+            <button class="btn" id="divide" aria-label="Divide">÷</button>
+            <button class="btn" id="clear">Clear</button>
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

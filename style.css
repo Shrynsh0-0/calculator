@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 1rem;
+    min-height: 100vh;
+    background-color: antiquewhite;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card {
+    background-color: whitesmoke;
+    width: 100%;
+    max-width: 780px;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(33, 31, 31, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.header {
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.25rem;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+}
+
+/* Equation Row */
+.input {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    flex: 1;
+    min-width: 0;
+}
+
+.operator-field {
+    flex: 0 0 auto;
+    align-items: center;
+}
+
+.input1, 
+.input2 {
+    width: 100%;
+    height: 56px;
+    padding: 0 0.75rem;
+    border: 1px solid whitesmoke;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    text-align: center;
+    outline: none;
+    transition: border-color 0.15s ease;
+}
+
+.input1:focus,
+.input2:focus {
+    border-color: blue;
+}
+
+.operator {
+    height: 56px;
+    min-width: 56px;
+    padding: 0 0.75rem;
+    border: 1px solid whitesmoke;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.equals {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.output {
+    width: 100%;
+    height: 56px;
+    padding: 0 0.75rem;
+    border: 1px solid whitesmoke;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 1.25rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Controls Row */
+.controls {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.75rem;
+}
+
+.btn {
+    height: 48px;
+    border: none;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.15s ease;
+}
+
+.btn:hover {
+    background-color: rgb(70, 58, 196);
+}
+
+#clear {
+    background-color: #b91c1c;
+    font-size: 0.95rem;
+    letter-spacing: 0.04em;
+}
+
+#clear:hover {
+    background-color: #991b1b;
+}
